@@ -1,0 +1,5 @@
+# Generated reports (contain subscription/VM details - don't commit)
+OSDisk-Snapshot-Report-*.xlsx
+OSDisk-Snapshot-Report-*.csv
+*.xlsx
+*.csv
